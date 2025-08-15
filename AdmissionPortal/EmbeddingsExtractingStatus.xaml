@@ -1,0 +1,35 @@
+﻿<Window x:Class="Smart_Attendance.EmbeddingsExtractingStatus"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Smart_Attendance"
+        mc:Ignorable="d"
+        Title="EmbeddingsExtractingStatus" Height="450" Width="800"
+        Loaded="Window_Loaded">
+
+    <Window.Resources>
+        <Storyboard x:Key="BlinkingStoryboard" AutoReverse="True" RepeatBehavior="Forever">
+            <!-- Animate the Background color of the TextBox -->
+            <ColorAnimation
+                Storyboard.TargetProperty="(TextBox.Background).(SolidColorBrush.Color)"
+                From="Green"
+                To="Transparent"
+                Duration="0:0:2" />
+        </Storyboard>
+    </Window.Resources>
+
+    <Grid Background="#FF0F4786">
+        <!-- First Output Text Box for Python Script -->
+        <TextBox x:Name="OutputTextBox" VerticalAlignment="Top" Margin="10,158,10,0" Height="200" IsReadOnly="True" VerticalScrollBarVisibility="Auto" AcceptsReturn="True">
+            <!-- Set Background to SolidColorBrush so it can be animated -->
+            <TextBox.Background>
+                <SolidColorBrush Color="White"/>
+            </TextBox.Background>
+        </TextBox>
+
+        <!-- TextBlock for instruction -->
+        <TextBlock HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,10,10,0" FontSize="40" Text="Please wait for the embeddings extraction." />
+        <TextBlock HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,100,10,0" FontSize="40" Text="We'll let you know once it's done." />
+    </Grid>
+</Window>

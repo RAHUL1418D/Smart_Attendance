@@ -1,0 +1,116 @@
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Smart Attendance.exe
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Smart Attendance.deps.json
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Smart Attendance.runtimeconfig.json
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Smart Attendance.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Smart Attendance.pdb
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\MainWindow.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\App.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance_MarkupCompile.cache
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.g.resources
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.GeneratedMSBuildEditorConfig.editorconfig
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.AssemblyInfoInputs.cache
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.AssemblyInfo.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.csproj.CoreCompileInputs.cache
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.dll
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\refint\Smart Attendance.dll
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.pdb
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.genruntimeconfig.cache
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\ref\Smart Attendance.dll
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance_Content.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\PhotoCaptureResultWindow.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\PhotoCaptureResultWindow.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\ImageProcessingStatus.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\ImageProcessingStatus.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\EmbeddingsExtractingStatus.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance_MarkupCompile.lref
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\EmbeddingsExtractingStatus.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\AdmissionDashboard.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\AdmissionDashboard.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Window1.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Window1.baml
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\DnsClient.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Snappier.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart Attendance.csproj.AssemblyReference.cache
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\attendance.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\attendance.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\Smart At.B47790AA.Up2Date
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\AdminDashboard.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\AdminDashboard.baml
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\ViewSchedulesWindow.g.cs
+C:\MINE\Smart Attendance\obj\Debug\net8.0-windows\ViewSchedulesWindow.baml
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\Microsoft.Win32.TaskScheduler.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\de\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\es\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\fr\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\it\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\ja\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\pl\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\ru\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\sv\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\tr\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\zh-CN\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\Smart Attendance\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Smart Attendance.exe
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Smart Attendance.deps.json
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Smart Attendance.runtimeconfig.json
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Smart Attendance.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Smart Attendance.pdb
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\DnsClient.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Snappier.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\Microsoft.Win32.TaskScheduler.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\de\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\es\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\fr\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\it\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\ja\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\pl\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\ru\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\sv\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\tr\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\zh-CN\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Win32.TaskScheduler.resources.dll
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.csproj.AssemblyReference.cache
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\AdminDashboard.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\AdmissionDashboard.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\attendance.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\ImageProcessingStatus.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\MainWindow.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\PhotoCaptureResultWindow.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Window1.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\AdminDashboard.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\AdmissionDashboard.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\attendance.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\EmbeddingsExtractingStatus.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\ImageProcessingStatus.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\PhotoCaptureResultWindow.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\ViewSchedulesWindow.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Window1.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\App.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance_Content.g.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance_MarkupCompile.cache
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance_MarkupCompile.lref
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\EmbeddingsExtractingStatus.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\ViewSchedulesWindow.baml
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.g.resources
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.GeneratedMSBuildEditorConfig.editorconfig
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.AssemblyInfoInputs.cache
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.AssemblyInfo.cs
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.csproj.CoreCompileInputs.cache
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart At.B47790AA.Up2Date
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.dll
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\refint\Smart Attendance.dll
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.pdb
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\Smart Attendance.genruntimeconfig.cache
+C:\MINE\AdmissionPortal\obj\Debug\net8.0-windows\ref\Smart Attendance.dll

@@ -1,0 +1,41 @@
+.login-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 300px;
+	border-radius: 2rem;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+	background-color: #f5f5f1;
+	padding: 10%;
+	font-size: 145%;
+	font-weight: 450;
+	font-family: "Times New Roman", Times, serif;
+	margin-left: -50px;
+}
+
+.login-form input {
+	border-radius: 1rem;
+	height: 0.7cm;
+	border-style: hidden;
+	padding-left: 7%;
+}
+
+.login-form select {
+	border-radius: 1rem;
+	height: 0.8cm;
+	padding-left: 7%;
+	border-style: hidden;
+	appearance: none;
+}
+
+.login-form button {
+	background-color: rgb(0, 0, 0);
+	color: white;
+	font-size: medium;
+	width: 3cm;
+	padding: 3%;
+	border-radius: 0.7rem;
+	align-self: center;
+	margin-top: 10%;
+	padding: 5%;
+}

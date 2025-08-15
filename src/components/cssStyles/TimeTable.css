@@ -1,0 +1,65 @@
+.time-table {
+	padding: 20px;
+  }
+  
+  .time-table h2 {
+	font-size: 250%;
+	font-family: cursive;
+	color: #d8996c;
+  }
+  
+  .timetable-grid {
+	display: grid;
+	grid-template-columns: 120px repeat(6, 1fr);
+	gap: 5px;
+  }
+  
+  .header-row {
+	display: grid;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
+  }
+  
+  .day-row {
+	display: grid;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
+  }
+  
+  .header-cell,
+  .day-cell,
+  .timetable-cell {
+	height: 60px;
+	padding: 10px;
+	border: 1px solid #ccc;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+  }
+  
+  .day-cell {
+	font-weight: bold;
+	background-color: #ffcccc;
+	grid-column: 1;
+  }
+  
+  .header-cell {
+	font-weight: bold;
+	background-color: #ffcccc;
+  }
+  
+  .timetable-cell {
+	min-width: 120px;
+	height: 60px;
+	padding: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+  }
+  
+  .subject {
+	font-weight: bold;
+	font-size: 1.1em;
+  }
+  

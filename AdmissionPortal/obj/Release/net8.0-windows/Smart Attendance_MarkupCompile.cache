@@ -1,0 +1,20 @@
+﻿Smart Attendance
+
+
+winexe
+C#
+.cs
+C:\MINE\AdmissionPortal\obj\Release\net8.0-windows\
+Smart_Attendance
+none
+false
+TRACE;RELEASE;NET;NET8_0;NETCOREAPP
+C:\MINE\AdmissionPortal\App.xaml
+91033271039
+1-101256760
+121466423217
+206-2044895312
+AdminDashboard.xaml;AdmissionDashboard.xaml;attendance.xaml;EmbeddingsExtractingStatus.xaml;ImageProcessingStatus.xaml;MainWindow.xaml;PhotoCaptureResultWindow.xaml;ViewSchedulesWindow.xaml;Window1.xaml;
+
+True
+

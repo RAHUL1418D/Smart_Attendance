@@ -1,0 +1,23 @@
+﻿<Window x:Class="Smart_Attendance.ImageProcessingStatus"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Status"
+        Width="800" Height="510">
+    <Grid Background="#FF0F4786">
+        <TextBlock HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="15" Margin="0,20">Image Processing Status</TextBlock>
+
+        <!-- Folder Progress Bar -->
+        <TextBlock HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,50,0,0" FontSize="15" Text="Folders Progress:" />
+        <ProgressBar HorizontalAlignment="Left" x:Name="FolderProgressBar" VerticalAlignment="Top" Margin="20,100,20,0" Height="20" Minimum="0" Maximum="100" Width="540" />
+
+        <!-- Photo Progress Bar -->
+        <TextBlock HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,150,0,0" FontSize="15" Text="Photos Progress:" />
+        <ProgressBar HorizontalAlignment="Left" x:Name="PhotoProgressBar" VerticalAlignment="Top" Margin="20,200,20,0" Height="20" Minimum="0" Maximum="100" Width="540" />
+
+        <!-- Second Output Text Box for Folder/Photo Progress -->
+        <TextBox x:Name="ProgressTextBox" VerticalAlignment="Top" Margin="20,250,20,0" Height="80" IsReadOnly="True" VerticalScrollBarVisibility="Auto" AcceptsReturn="True" RenderTransformOrigin="0.511,0.092" TextChanged="ProgressTextBox_TextChanged" />
+
+        <!-- First Output Text Box for Python Script -->
+        <TextBox x:Name="OutputTextBox" VerticalAlignment="Top" Margin="20,365,20,0" Height="80" IsReadOnly="True" VerticalScrollBarVisibility="Auto" AcceptsReturn="True" />
+    </Grid>
+</Window>

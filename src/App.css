@@ -1,0 +1,9 @@
+.dashboard-container {
+  margin: 86px;
+  display: flex;
+  flex-direction: row-reverse;
+  height: 100vh;
+  margin-top: 250px;
+  margin-right: 250px;
+}
+

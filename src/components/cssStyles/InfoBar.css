@@ -1,0 +1,51 @@
+.info-bar {
+	position: fixed;
+	top: 20%;
+	left: 2%;
+	width: 280px;
+	background-color: #ffffff;
+	color: #333;
+	border-radius: 1.5rem;
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+	padding: 20px;
+	box-sizing: border-box;
+	z-index: 1000;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	overflow-y: auto;
+	max-height: 65vh;
+}
+
+.info-title {
+	font-size: 1.8rem;
+	color: #e53935;
+	margin-bottom: 15px;
+	text-align: center;
+	font-weight: 600;
+}
+
+.info-section {
+	margin-bottom: 20px;
+}
+
+.info-section h3 {
+	margin: 0;
+	font-size: 1rem;
+	color: #555;
+	font-weight: 600;
+}
+
+.info-section p{
+	font-size: 0.95rem;
+	color: #333;
+	margin: 5px 0;
+}
+
+@media screen and (max-width: 768px) {
+	.info-bar {
+		position: relative;
+		width: 90%;
+		margin: 20px auto;
+		top: unset;
+		left: unset;
+	}
+}
